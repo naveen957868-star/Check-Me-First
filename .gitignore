@@ -1,0 +1,25 @@
+
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Environment secrets
+.env
+**/.env
+!.env.example
+
+# Database files
+*.db
+*.db-shm
+*.db-wal
+
+# Build files
+dist/
+**/dist/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
